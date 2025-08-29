@@ -1,221 +1,321 @@
-# Autocentrum - Autorizovaný dealer FIAT
+# 🚗 Autocentrum Roškota - Janoušek s.r.o.
 
-Moderní webová stránka pro autorizovaného dealera značek FIAT a Alfa Romeo vytvořená pomocí HTML, Tailwind CSS a Swiper.js.
+> **Autorizovaný dealer FIAT • FIAT Professional • Alfa Romeo**
 
-## 📋 Popis projektu
+Moderní, responzivní webová stránka pro autocentrum specializující se na prodej a servis vozidel značek FIAT a Alfa Romeo.
 
-Jedná se o statický web s moderním, responzivním designem pro autocentrum specializující se na prodej a servis vozidel značek FIAT a Alfa Romeo. Web je vytvořen s použitím HTML, Tailwind CSS, Swiper.js pro interaktivní slider a vanilla JavaScript pro mobilní menu.
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-## 🚀 Funkce
+## 📋 Obsah
 
+- [O projektu](#-o-projektu)
+- [Funkce](#-funkce)
+- [Technologie](#-technologie)
+- [Struktura projektu](#-struktura-projektu)
+- [Instalace](#-instalace)
+- [Použití](#-použití)
+- [Konfigurace](#-konfigurace)
+- [Nasazení](#-nasazení)
+- [Příspěvky](#-příspěvky)
+- [Licence](#-licence)
+
+## 🎯 O projektu
+
+Webová stránka pro autocentrum poskytující kompletní služby v oblasti prodeje a servisu vozidel značek FIAT a Alfa Romeo. Stránka je navržena s důrazem na moderní design, responzivitu a uživatelskou přívětivost.
+
+### 🏢 O společnosti
+- **Název:** Autocentrum Roškota - Janoušek s.r.o.
+- **Adresa:** Hlavní 101, 250 84 Křenice, Praha - východ
+- **Telefon:** +420 323 605 313
+- **Email:** info@fiat-krenice.cz
+
+## ✨ Funkce
+
+### 🎨 Design & UX
 - **Responzivní design** - optimalizováno pro všechny zařízení
 - **Moderní UI/UX** - čistý a profesionální vzhled
-- **Interaktivní slider** - Swiper.js carousel s autoplay a navigací
-- **Hamburger menu** - animované mobilní menu s backdrop blur efektem
-- **Kontaktní informace** - přehledné zobrazení kontaktů a otevírací doby
-- **Google Maps integrace** - interaktivní mapa s lokalizací
-- **SEO optimalizace** - správné meta tagy a struktura
 - **Přístupnost** - WCAG kompatibilní design
+- **Rychlé načítání** - optimalizované obrázky a kód
 
-## 📁 Struktura souborů
+### 🖼️ Interaktivní prvky
+- **Swiper.js carousel** - automatický slider s navigací
+- **Hamburger menu** - animované mobilní menu
+- **Hover efekty** - vizuální feedback pro uživatele
+- **Smooth transitions** - plynulé animace
 
-```
-fiat_dealership_v2/
-├── index.html                    # Hlavní stránka s sliderem
-├── servis.html                   # Stránka servisu
-├── prodej.html                   # Stránka prodeje
-├── pojisteni.html                # Stránka pojištění
-├── onas.html                     # Stránka O nás
-├── kontakt.html                  # Kontaktní stránka
-├── images/                       # Složka s obrázky
-│   ├── logo.png                  # Logo autocentra
-│   ├── grandePanda.jpg           # Fiat Grande Panda
-│   ├── 600e.jpg                  # Fiat 600e
-│   ├── 500e.jpg                  # Fiat 500e
-│   ├── fiat-logo.png             # FIAT logo
-│   ├── fiat-professional-logo.png # FIAT Professional logo
-│   └── alfa-logo.png             # Alfa Romeo logo
-└── README.md                     # Tento soubor
-```
+### 📞 Kontakt & Informace
+- **Kontaktní formulář** - s GDPR compliance
+- **Google Maps integrace** - interaktivní mapa
+- **Otevírací doba** - přehledné zobrazení
+- **Quick contact bar** - rychlý přístup k kontaktům
 
-## 🎨 Design
-
-- **Barvy**: FIAT červená (#dc2626), bordo (#963720), černá a bílá
-- **Typografie**: Poppins font pro text, Arial Black pro nadpisy
-- **Layout**: Grid a Flexbox pro responzivní design
-- **Komponenty**: Karty, tlačítka, slider s konzistentním stylem
-- **Animace**: Plynulé přechody a hover efekty
-
-## 📱 Responzivita
-
-Web je plně responzivní a optimalizovaný pro:
-- **Desktop** (1024px+) - třísloupcový layout, plná navigace
-- **Tablet** (768px - 1023px) - adaptivní layout
-- **Mobile** (do 767px) - jednosloupcový layout, hamburger menu
+### 🔧 Technické funkce
+- **SEO optimalizace** - meta tagy a struktura
+- **Cross-browser kompatibilita** - funguje ve všech prohlížečích
+- **Mobile-first přístup** - primárně navrženo pro mobilní zařízení
 
 ## 🛠️ Technologie
 
-- **HTML5** - sémantická struktura
-- **Tailwind CSS** - utility-first CSS framework
-- **Swiper.js** - moderní slider/carousel knihovna
-- **Vanilla JavaScript** - interaktivita bez frameworků
-- **Google Maps API** - integrovaná mapa
+| Technologie | Verze | Účel |
+|-------------|-------|------|
+| **HTML5** | Latest | Sémantická struktura |
+| **CSS3** | Latest | Stylování |
+| **Tailwind CSS** | 3.4+ | Utility-first CSS framework |
+| **JavaScript (ES6+)** | Latest | Interaktivita |
+| **Swiper.js** | 11+ | Carousel/slider |
+| **Google Maps API** | Latest | Interaktivní mapa |
+| **Formspree** | Latest | Kontaktní formulář |
 
-## 🚗 Značky a služby
+## 📁 Struktura projektu
 
-### FIAT
-- **Osobní vozidla** - autorizovaný servis a prodej
-- **Užitková vozidla** - autorizovaný servis a prodej
+```
+fiat_dealership_v2/
+├── 📄 HTML soubory
+│   ├── index.html              # 🏠 Hlavní stránka
+│   ├── servis.html             # 🔧 Servis
+│   ├── prodej.html             # 🚗 Prodej
+│   ├── pojisteni.html          # 🛡️ Pojištění
+│   ├── onas.html               # 👥 O nás
+│   ├── kontakt.html             # 📞 Kontakt
+│   ├── thank-you.html          # ✅ Děkujeme
+│   └── privacy-policy.html     # 🔒 Ochrana osobních údajů
+│
+├── 🖼️ images/
+│   ├── logo.png                # 🏢 Logo autocentra
+│   ├── logo2.png               # 🏢 Bílé logo (footer)
+│   ├── icon.png                # 🎯 Favicon
+│   ├── GrandePanda.webp        # 🚗 Fiat Grande Panda
+│   ├── fiatP_fleet.webp        # 🚛 Fiat Professional Fleet
+│   ├── 600e.webp               # ⚡ Fiat 600e
+│   ├── 500e.webp               # ⚡ Fiat 500e
+│   ├── Doblo.webp              # 🚐 Fiat Doblo
+│   ├── fiat-logo.png           # 🏁 FIAT logo
+│   ├── fiat-professional-logo.png # 🏁 FIAT Professional logo
+│   ├── alfa-logo.png           # 🏁 Alfa Romeo logo
+│   ├── autosalon.webp          # 🏢 Autosalon
+│   └── puvodni_dilna.webp      # 🔧 Původní autodílna
+│
+└── 📖 README.md                # 📋 Dokumentace
+```
 
-### Alfa Romeo
-- **Autorizovaný servis**
+## 🚀 Instalace
 
-## 📦 Instalace a spuštění
+### Předpoklady
+- Moderní webový prohlížeč
+- Lokální webový server (doporučeno)
 
-1. **Stažení souborů**
+### Kroky instalace
+
+1. **Klonování repozitáře**
    ```bash
-   git clone [repository-url]
+   git clone https://github.com/username/fiat_dealership_v2.git
    cd fiat_dealership_v2
    ```
 
-2. **Spuštění lokálního serveru** (doporučeno kvůli Swiper.js)
+2. **Spuštění lokálního serveru**
+
+   **Pomocí Python:**
    ```bash
-   # Pomocí Python
+   # Python 3
    python -m http.server 8000
    
-   # Pomocí Node.js
+   # Python 2
+   python -m SimpleHTTPServer 8000
+   ```
+
+   **Pomocí Node.js:**
+   ```bash
    npx serve .
-   
-   # Nebo jednoduše otevřete index.html v prohlížeči
+   ```
+
+   **Pomocí PHP:**
+   ```bash
+   php -S localhost:8000
    ```
 
 3. **Otevření v prohlížeči**
-   - Přejděte na `http://localhost:8000` (pokud používáte server)
-   - Nebo otevřete `index.html` přímo v prohlížeči
-
-## 📝 Úprava obsahu
-
-### Změna textů
-Všechny texty jsou přímo v HTML souborech. Jednoduše upravte obsah v příslušných souborech.
-
-### Změna obrázků ve slideru
-1. Nahraďte obrázky ve složce `images/`
-2. Upravte cesty k obrázům v `index.html` v sekci Swiper slider:
-   ```html
-   <div class="swiper-slide">
-     <img src="images/vas-obrazek.jpg" alt="Popis obrázku" class="object-cover w-full h-[250px] md:h-[400px]">
-   </div>
+   ```
+   http://localhost:8000
    ```
 
-### Změna barev
+## 📖 Použití
+
+### 🏠 Hlavní stránka (`index.html`)
+- **Hero sekce** s interaktivním sliderem
+- **Kategorie služeb** (FIAT, FIAT Professional, Alfa Romeo)
+- **Příběh společnosti** s klíčovými službami
+- **Kontaktní informace** a mapa
+
+### 🔧 Servis (`servis.html`)
+- **Seznam servisních služeb**
+- **Tým servisu** s kontaktními údaji
+- **Autorizované značky** (FIAT, FIAT Professional, Alfa Romeo)
+
+### 🚗 Prodej (`prodej.html`)
+- **Seznam prodejních služeb**
+- **Prodejci** s kontaktními údaji
+- **Nové a ojeté vozy**
+
+### 🛡️ Pojištění (`pojisteni.html`)
+- **Pojišťovací služby**
+- **Sjednání pojištění**
+- **Poradenství**
+
+### 👥 O nás (`onas.html`)
+- **Historie společnosti**
+- **Tým** s kontaktními údaji
+- **Klíčové služby**
+
+### 📞 Kontakt (`kontakt.html`)
+- **Kontaktní formulář** s GDPR compliance
+- **Kontaktní údaje**
+- **Otevírací doba**
+- **Mapa**
+
+## ⚙️ Konfigurace
+
+### 🎨 Změna barev
 Barvy jsou definované v Tailwind konfiguraci na začátku každého HTML souboru:
+
 ```javascript
 tailwind.config = {
     theme: {
         extend: {
             colors: {
-                'fiat-bordo': '#963720',
-                'fiat-red': '#dc2626',
-                'fiat-red-dark': '#b91c1c',
-                'fiat-black': '#000000',
-                'fiat-white': '#ffffff',
+                'fiat-red': '#dc2626',      // Hlavní červená
+                'fiat-bordo': '#963720',    // Bordo
+                'fiat-black': '#000000',    // Černá
+                'fiat-white': '#ffffff',    // Bílá
             }
         }
     }
 }
 ```
 
-### Úprava Swiper slideru
-Nastavení slideru je v `index.html` na konci souboru:
+### 🖼️ Změna obrázků ve slideru
+Upravte sekci Swiper slider v `index.html`:
+
+```html
+<div class="swiper-slide">
+    <img src="images/vas-obrazek.webp" alt="Popis obrázku" class="object-cover w-full h-full">
+</div>
+```
+
+### 📍 Změna mapy
+Upravte iframe element v `index.html`:
+
+```html
+<iframe 
+    src="VAŠE_GOOGLE_MAPS_URL"
+    width="100%" 
+    height="400" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy">
+</iframe>
+```
+
+### 📧 Konfigurace kontaktního formuláře
+Upravte Formspree endpoint v `kontakt.html`:
+
+```html
+<form action="https://formspree.io/f/VAS_ENDPOINT" method="POST">
+```
+
+### ⚡ Swiper.js konfigurace
+Nastavení slideru v `index.html`:
+
 ```javascript
 const swiper = new Swiper('.swiper', {
-  loop: true,
-  autoplay: {
-    delay: 6000, // Doba zobrazení snímku v ms
-    disableOnInteraction: false,
-  },
-  pagination: {
-    el: '.swiper-pagination',
-    clickable: true,
-  },
-  navigation: {
-    nextEl: '.swiper-button-next',
-    prevEl: '.swiper-button-prev',
-  },
+    loop: true,
+    autoplay: {
+        delay: 6000,                    // Doba zobrazení snímku
+        disableOnInteraction: false,    // Pokračovat po interakci
+    },
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+    },
+    navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+    },
 });
 ```
 
-### Změna mapy
-Upravte URL v iframe elementu na stránce `index.html`:
-```html
-<iframe src="VAŠE_GOOGLE_MAPS_URL"></iframe>
+## 🌐 Nasazení
+
+### 📦 Statický hosting
+
+**GitHub Pages:**
+```bash
+git add .
+git commit -m "Deploy to GitHub Pages"
+git push origin main
 ```
 
-## 📞 Kontaktní informace
+**Netlify:**
+1. Přetáhněte složku do Netlify
+2. Nebo připojte GitHub repozitář
 
-Pro úpravu kontaktních informací upravte následující soubory:
-- `kontakt.html` - hlavní kontaktní údaje
-- `index.html` - footer sekce a quick contact bar
-- Všechny ostatní stránky - footer sekce
+**Vercel:**
+```bash
+npm i -g vercel
+vercel
+```
 
-## 🔧 Přizpůsobení
+### 🔧 Klasický web hosting
+1. Nahrajte všechny soubory na FTP server
+2. Ujistěte se, že `index.html` je v root složce
+3. Zkontrolujte funkčnost všech odkazů
 
-### Přidání nové stránky
-1. Vytvořte nový HTML soubor
-2. Zkopírujte základní strukturu z existující stránky
-3. Upravte obsah a navigaci
-4. Přidejte odkaz do navigace všech stránek
+### 🔒 HTTPS
+Web je připraven pro HTTPS nasazení. Všechny externí odkazy používají HTTPS protokol.
 
-### Změna navigace
-Upravte navigační menu ve všech HTML souborech:
-- Desktop navigace v `<nav>` elementu
-- Mobilní menu v `#mobile-menu` divu
+## 📝 Příspěvky
 
-### Přidání nové značky
-1. Přidejte logo do složky `images/`
-2. Upravte sekci kategorií v `index.html`
-3. Vytvořte příslušnou stránku pro značku
+Příspěvky jsou vítány! Pro přispění:
 
-## 📈 SEO optimalizace
+1. Fork repozitáře
+2. Vytvořte feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit změn (`git commit -m 'Add some AmazingFeature'`)
+4. Push do branch (`git push origin feature/AmazingFeature`)
+5. Otevřete Pull Request
 
-Web obsahuje základní SEO prvky:
-- Správné meta tagy
-- Sémantická HTML struktura
-- Alt texty pro obrázky
-- Responzivní design
-- Rychlé načítání
-- Optimalizované obrázky (WebP formát)
-
-## 🚀 Nasazení
-
-Web lze nasadit na jakýkoliv statický hosting:
-- **GitHub Pages**
-- **Netlify**
-- **Vercel**
-- **Firebase Hosting**
-- **Klasický web hosting**
-
-## 🔄 Aktualizace a údržba
-
-### Pravidelné úkoly
-- Kontrola a aktualizace kontaktních informací
-- Přidání nových vozidel do slideru
-- Aktualizace otevírací doby
-- Kontrola funkčnosti formulářů
-
-### Monitoring
-- Rychlost načítání stránek
-- Funkčnost na různých zařízeních
-- SEO pozice
+### 📋 Coding standards
+- Používejte sémantické HTML5 tagy
+- Dodržujte Tailwind CSS konvence
+- Pište čistý, čitelný JavaScript
+- Optimalizujte obrázky (WebP formát)
+- Testujte responzivitu
 
 ## 📄 Licence
 
-Tento projekt je vytvořen pro autocentrum jako autorizovaný dealer FIAT a Alfa Romeo.
+Tento projekt je vytvořen pro **Autocentrum Roškota - Janoušek s.r.o.** jako autorizovaný dealer FIAT a Alfa Romeo.
 
-## 🤝 Podpora
+**Všechna práva vyhrazena.** © 2025 Autocentrum Roškota - Janoušek s.r.o.
 
-Pro technickou podporu nebo dotazy kontaktujte vývojový tým.
+## 📞 Podpora
+
+### 🆘 Technická podpora
+- **Email:** info@fiat-krenice.cz
+- **Telefon:** +420 323 605 313
+
+### 🐛 Reportování bugů
+Pokud najdete bug nebo máte návrh na vylepšení, vytvořte issue v GitHub repozitáři.
+
+### 💡 Návrhy na vylepšení
+Všechny návrhy na vylepšení jsou vítány. Prosím, vytvořte issue s popisem požadované funkce.
 
 ---
 
-**Vytvořeno s ❤️ pro autorizovaného dealera FIAT a Alfa Romeo** 
+<div align="center">
+
+**Vytvořeno s ❤️ pro autorizovaného dealera FIAT a Alfa Romeo**
+
+[🏠 Domů](index.html) • [🔧 Servis](servis.html) • [🚗 Prodej](prodej.html) • [📞 Kontakt](kontakt.html)
+
+</div> 

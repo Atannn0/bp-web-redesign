@@ -65,7 +65,7 @@
                 </div>
             </div>
             <div class="flex items-center space-x-4 mt-2 md:mt-0 justify-center md:justify-start">
-                <span class="text-sm">Po-Pá: 8-18 | So: 9-12 | Ne: zavřeno</span>
+                <span class="text-sm">Po-Pá: 7-18 | So: 8-12 | Ne: zavřeno</span>
             </div>
         </div>
     </div>
@@ -75,7 +75,7 @@
         <!-- Logo -->
         <div class="flex items-center z-30 ml-4 flex-shrink-0">
             <a href="index.html">
-                <img src="images/logo.png" alt="Autocentrum logo" class="h-10 lg:h-14 xl:h-16 w-auto object-contain cursor-pointer">
+                <img src="images/logo.png" alt="Autocentrum logo" class="h-10 lg:h-14 xl:h-16 w-auto object-contain cursor-pointer hover:opacity-80 transition-opacity">
             </a>
         </div>
         
@@ -102,19 +102,27 @@
     <div id="mobile-overlay" class="fixed inset-0 bg-fiat-white/60 backdrop-blur-sm z-40 lg:hidden hidden"></div>
     
     <!-- Mobile Menu -->
-    <div id="mobile-menu" class="fixed inset-0 bg-gray-100 z-50 flex flex-col items-center justify-center gap-8 transform transition-transform duration-300 translate-x-full lg:hidden">
+    <div id="mobile-menu" class="fixed inset-0 bg-gray-100 z-50 flex flex-col transform transition-transform duration-300 translate-x-full lg:hidden">
         <button id="close-menu" class="absolute top-4 right-4 text-3xl text-fiat-black hover:text-fiat-red transition z-50">
             &times;
         </button>
-        <!-- Logo in mobile menu -->
-        <div class="mb-8">
-            <img src="images/logo.png" alt="Autocentrum logo" class="h-16 w-auto object-contain">
+        
+        <!-- Scrollable content container -->
+        <div class="flex-1 overflow-y-auto flex flex-col items-center justify-center gap-6 px-4 py-8">
+            <!-- Logo in mobile menu -->
+            <div class="mb-4">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="Autocentrum logo" class="h-16 w-auto object-contain cursor-pointer hover:opacity-80 transition-opacity">
+                </a>
+            </div>
+            
+            <!-- Navigation links -->
+            <a href="servis.html" class="bg-fiat-white rounded-full px-8 py-3 text-fiat-black font-medium shadow hover:bg-gray-200 transition w-4/5 text-center text-lg whitespace-nowrap">Servis</a>
+            <a href="prodej.html" class="bg-fiat-white rounded-full px-8 py-3 text-fiat-black font-medium shadow hover:bg-gray-200 transition w-4/5 text-center text-lg whitespace-nowrap">Prodej</a>
+            <a href="pojisteni.html" class="bg-fiat-white rounded-full px-8 py-3 text-fiat-black font-medium shadow hover:bg-gray-200 transition w-4/5 text-center text-lg whitespace-nowrap">Pojištění</a>
+            <a href="onas.html" class="bg-fiat-red text-fiat-white rounded-full px-8 py-3 font-semibold shadow hover:bg-red-800 transition w-4/5 text-center text-lg whitespace-nowrap">O nás</a>
+            <a href="kontakt.html" class="bg-fiat-white rounded-full px-8 py-3 text-fiat-black font-medium shadow hover:bg-gray-200 transition w-4/5 text-center text-lg whitespace-nowrap">Kontakt</a>
         </div>
-        <a href="servis.html" class="bg-fiat-white rounded-full px-8 py-3 text-fiat-black font-medium shadow hover:bg-gray-200 transition w-4/5 text-center text-lg whitespace-nowrap">Servis</a>
-        <a href="prodej.html" class="bg-fiat-white rounded-full px-8 py-3 text-fiat-black font-medium shadow hover:bg-gray-200 transition w-4/5 text-center text-lg whitespace-nowrap">Prodej</a>
-        <a href="pojisteni.html" class="bg-fiat-white rounded-full px-8 py-3 text-fiat-black font-medium shadow hover:bg-gray-200 transition w-4/5 text-center text-lg whitespace-nowrap">Pojištění</a>
-        <a href="onas.html" class="bg-fiat-red text-fiat-white rounded-full px-8 py-3 font-semibold shadow hover:bg-red-800 transition w-4/5 text-center text-lg whitespace-nowrap">O nás</a>
-        <a href="kontakt.html" class="bg-fiat-white rounded-full px-8 py-3 text-fiat-black font-medium shadow hover:bg-gray-200 transition w-4/5 text-center text-lg whitespace-nowrap">Kontakt</a>
     </div>
 
     <!-- Main Content -->
@@ -135,7 +143,7 @@
                         
                         <p class="mb-6">Naše cesta začala v roce 1991 jako Fiat autodílna a značka FIAT je s námi pevně spjatá dodnes. Postupně jsme se rozvíjeli a v roce 2000 otevřeli nový autosalon s moderně vybaveným servisem, který nám umožnil poskytovat zákazníkům ještě komplexnější služby. O tři roky později jsme původní dílnu přeměnili na specializovanou lakovnu, čímž jsme doplnili servisní zázemí o další důležitou součást péče o vozy.</p>
                         
-                        <p class="mb-6">Dnes jsme autorizovaným prodejcem a servisem vozů Fiat a Fiat Professional a zároveň autorizovaným servisem pro značku Alfa Romeo. Naši odborníci se pravidelně školí a využívají moderní technické zázemí, aby váš vůz dostal tu nejlepší péči. Pokud hledáte místo, kde se spojuje profesionalita, tradice a přátelský přístup, jsme tu pro vás.</p>
+                        <p class="mb-6">Dnes jsme autorizovaným prodejcem a servisem vozů Fiat a Fiat Professional a zároveň autorizovaným servisem pro značku Alfa Romeo. Naši odborníci se pravidelně školí a využívají moderních technických zařízení, aby váš vůz dostal tu nejlepší péči. Pokud hledáte místo, kde se spojuje profesionalita, tradice a přátelský přístup, jsme tu pro vás.</p>
                         
                         <!-- Klíčové služby -->
                         <div class="space-y-3 mt-8">
@@ -153,7 +161,7 @@
                                         <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
                                     </svg>
                                 </div>
-                                <span class="text-gray-700 font-medium">Autorizovaný servis a diagnostika</span>
+                                <span class="text-gray-700 font-medium">Autorizovaný servis</span>
                             </div>
                             <div class="flex items-center space-x-3">
                                 <div class="w-6 h-6 bg-fiat-red rounded-full flex items-center justify-center flex-shrink-0">
@@ -176,8 +184,8 @@
                 </div>
                 <div class="space-y-6">
                     <div>
-                        <img src="images/historic-workshop.jpg" alt="Původní dílna" class="rounded-xl shadow-xl w-full object-cover h-64 mb-2">
-                        <p class="text-sm text-gray-600 text-left">Původní dílna</p>
+                        <img src="images/puvodni_dilna.webp" alt="Původní dílna" class="rounded-xl shadow-xl w-full object-cover h-64 mb-2">
+                        <p class="text-sm text-gray-600 text-left">Původní autodílna</p>
                     </div>
                     <div>
                         <img src="images/autosalon.webp" alt="Současné autocentrum" class="rounded-xl shadow-xl w-full object-cover h-64 mb-2">
@@ -206,7 +214,7 @@
                     <h3 class="text-lg font-bold text-fiat-black mb-1">Ladislav Roškota</h3>
                     <p class="text-fiat-red font-semibold mb-1">Ředitel společnosti</p>
                     <p class="text-fiat-red font-semibold mb-2">Vedoucí servisu</p>
-                    <a href="mailto:jan.novak@fiat-dealership.cz" class="text-sm text-fiat-black hover:text-fiat-red transition mb-1">jan.novak@fiat-dealership.cz</a>
+                    <a href="mailto:servis@fiat-krenice.cz" class="text-sm text-fiat-black hover:text-fiat-red transition mb-1">servis@fiat-krenice.cz</a>
                     <a href="tel:+420602347033" class="text-sm text-fiat-black hover:text-fiat-red transition">+420 602 347 033</a>
                 </div>
                 
@@ -364,8 +372,8 @@
                     <div class="pt-2">
                         <h4 class="font-medium text-sm mb-1">Otevírací doba:</h4>
                         <div class="text-xs text-gray-300 space-y-1">
-                            <div>Po-Pá: 8:00 - 18:00</div>
-                            <div>So: 9:00 - 12:00</div>
+                            <div>Po-Pá: 7:00 - 18:00</div>
+                            <div>So: 8:00 - 12:00</div>
                             <div>Ne: zavřeno</div>
                         </div>
                     </div>
