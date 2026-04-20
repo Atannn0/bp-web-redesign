@@ -9,3 +9,9 @@ node_modules/
 .vscode/
 *.swp
 *.swo
+
+# Pouze lokálně – na GitHub se necommitují (git rm --cached)
+thank-you.html
+italian_tricolore_A_style.png
+google304ad4481eec4ddf.html
+netlify.toml

@@ -34,7 +34,6 @@ Externí služby integrované do řešení (např. odeslání kontaktního formu
 ```
 /
 ├── index.html                 # Úvodní stránka
-├── thank-you.html             # Stránka po odeslání formuláře
 ├── servis/index.html          # Autorizovaný servis
 ├── prodej/index.html          # Prodej vozidel
 ├── pojisteni/index.html       # Pojištění
@@ -55,11 +54,12 @@ Externí služby integrované do řešení (např. odeslání kontaktního formu
 ├── package.json
 ├── package-lock.json
 ├── tailwind.config.cjs
-├── postcss.config.cjs
-└── netlify.toml               # Volitelné HTTP hlavičky cache (nasazení na Netlify)
+└── postcss.config.cjs
 ```
 
 Složka `node_modules/` se do repozitáře necommituje; po klonování ji obnoví příkaz `npm install`.
+
+Soubory uvedené v `.gitignore` jako lokální doplňky (např. `thank-you.html`, ověření Search Console, pomocné obrázky, `netlify.toml`) **nejsou součástí vzdáleného repozitáře**; při klonování je nutné je doplnit vlastními soubory nebo je vynechat, pokud je nepotřebujete.
 
 ## Spuštění a sestavení
 
