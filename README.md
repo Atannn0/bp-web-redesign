@@ -57,10 +57,6 @@ Externí služby integrované do řešení (např. odeslání kontaktního formu
 └── postcss.config.cjs
 ```
 
-Složka `node_modules/` se do repozitáře necommituje; po klonování ji obnoví příkaz `npm install`.
-
-Soubory uvedené v `.gitignore` jako lokální doplňky (např. `thank-you.html`, ověření Search Console, pomocné obrázky, `netlify.toml`) **nejsou součástí vzdáleného repozitáře**; při klonování je nutné je doplnit vlastními soubory nebo je vynechat, pokud je nepotřebujete.
-
 ## Spuštění a sestavení
 
 1. Nainstalujte závislosti (v kořeni repozitáře):
