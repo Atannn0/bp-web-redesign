@@ -3,35 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Děkujeme za vaši zprávu. Brzy vás budeme kontaktovat. Autocentrum Roškota - Janoušek s.r.o.">
     <title>Děkujeme za zprávu - Autocentrum</title>
-    <link rel="icon" type="image/png" href="images/icon.png">
-    <link rel="apple-touch-icon" href="images/icon.png">
+    <link rel="icon" type="image/png" href="/images/icon.png">
+    <link rel="apple-touch-icon" href="/images/icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'fiat-bordo': '#963720',
-                        'fiat-red': '#dc2626',
-                        'fiat-red-dark': '#b91c1c',
-                        'fiat-black': '#000000',
-                        'fiat-white': '#ffffff',
-                    },
-                    fontFamily: {
-                        'poppins': ['Poppins', 'sans-serif'],
-                        'fiat-advert': ['Arial Black', 'Helvetica Bold', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
+    <link rel="stylesheet" href="/dist/output.css">
     <style>
         body {
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
         }
         .fiat-headline {
             font-family: 'Arial Black', 'Helvetica Bold', sans-serif;
@@ -75,7 +57,10 @@
         <!-- Logo -->
         <div class="flex items-center z-30 ml-4 flex-shrink-0">
             <a href="index.html">
-                <img src="images/logo.png" alt="Autocentrum logo" class="h-10 lg:h-14 xl:h-16 w-auto object-contain cursor-pointer hover:opacity-80 transition-opacity">
+                <picture>
+                    <source type="image/webp" srcset="./images/logo-400.webp">
+                    <img src="./images/logo-400.png" srcset="./images/logo-400.png 400w, ./images/logo-800.png 800w" sizes="(max-width: 1024px) 160px, 333px" width="400" height="96" alt="Autocentrum logo" class="h-10 lg:h-14 xl:h-16 w-auto object-contain cursor-pointer hover:opacity-80 transition-opacity" decoding="async">
+                </picture>
             </a>
         </div>
         
@@ -91,7 +76,7 @@
         </div>
         
         <!-- Hamburger Menu Button -->
-        <button id="hamburger" class="lg:hidden flex flex-col justify-center items-center w-10 h-10 z-40 flex-shrink-0">
+        <button id="hamburger" type="button" aria-label="Otevřít menu" aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden flex flex-col justify-center items-center w-10 h-10 z-40 flex-shrink-0">
             <span class="block w-7 h-0.5 bg-fiat-black mb-1.5 transition-all duration-300"></span>
             <span class="block w-7 h-0.5 bg-fiat-black mb-1.5 transition-all duration-300"></span>
             <span class="block w-7 h-0.5 bg-fiat-black transition-all duration-300"></span>
@@ -103,7 +88,7 @@
     
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="fixed inset-0 bg-gray-100 z-50 flex flex-col transform transition-transform duration-300 translate-x-full lg:hidden">
-        <button id="close-menu" class="absolute top-4 right-4 text-3xl text-fiat-black hover:text-fiat-red transition z-50">
+        <button id="close-menu" type="button" aria-label="Zavřít menu" class="absolute top-4 right-4 text-3xl text-fiat-black hover:text-fiat-red transition z-50">
             &times;
         </button>
         
@@ -112,7 +97,10 @@
             <!-- Logo in mobile menu -->
             <div class="mb-4">
                 <a href="index.html">
-                    <img src="images/logo.png" alt="Autocentrum logo" class="h-16 w-auto object-contain cursor-pointer hover:opacity-80 transition-opacity">
+                    <picture>
+                        <source type="image/webp" srcset="./images/logo-400.webp">
+                        <img src="./images/logo-400.png" srcset="./images/logo-400.png 400w, ./images/logo-800.png 800w" sizes="160px" width="400" height="96" alt="Autocentrum logo" class="h-16 w-auto object-contain cursor-pointer hover:opacity-80 transition-opacity" decoding="async">
+                    </picture>
                 </a>
             </div>
             
@@ -180,18 +168,21 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
                 <!-- Company Info -->
                 <div class="space-y-4">
-                    <img src="images/logo2.png" alt="FIAT Dealership logo" class="h-12 w-auto object-contain">
+                    <picture>
+                        <source type="image/webp" srcset="./images/logo2-400.webp">
+                        <img src="./images/logo2-400.png" srcset="./images/logo2-400.png 400w, ./images/logo2-800.png 800w" sizes="(max-width: 1024px) 200px, 400px" width="400" height="96" alt="FIAT Dealership logo" class="h-12 w-auto object-contain" decoding="async">
+                    </picture>
                     <p class="text-sm text-gray-300">
                         Autorizovaný prodejce a servis vozů značky FIAT. Tradiční rodinná firma s dlouholetou tradicí a zkušenostmi.
                     </p>
                     <div class="flex space-x-4">
-                                                    <a href="https://www.facebook.com/share/14HS5ffMGn5/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-fiat-red transition-colors">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                                    <a href="https://www.facebook.com/share/14HS5ffMGn5/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="text-gray-300 hover:text-fiat-red transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                                 <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
                             </svg>
                         </a>
-                                                    <a href="https://www.instagram.com/fiat_krenice?igsh=MWJjN25kZjFxeGJkNw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-fiat-red transition-colors">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                                    <a href="https://www.instagram.com/fiat_krenice?igsh=MWJjN25kZjFxeGJkNw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-gray-300 hover:text-fiat-red transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                                 <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
                             </svg>
                         </a>
@@ -207,6 +198,7 @@
                         <li><a href="prodej.html" class="hover:text-fiat-red transition-colors">Prodej</a></li>
                         <li><a href="pojisteni.html" class="hover:text-fiat-red transition-colors">Pojištění</a></li>
                         <li><a href="onas.html" class="hover:text-fiat-red transition-colors">O nás</a></li>
+                        <li><a href="onas.html#kariera" class="hover:text-fiat-red transition-colors">Kariéra</a></li>
                         <li><a href="kontakt.html" class="hover:text-fiat-red transition-colors">Kontakt</a></li>
                     </ul>
                 </div>
@@ -254,12 +246,14 @@
                     </div>
                     <div class="flex space-x-6 text-sm text-gray-400">
                         <a href="privacy-policy.html" class="hover:text-fiat-red transition-colors">Ochrana osobních údajů</a>
-                        <a href="#" class="hover:text-fiat-red transition-colors">Cookies</a>
+                        <a href="#" data-cookie-settings-trigger class="hover:text-fiat-red transition-colors">Cookies</a>
                     </div>
                 </div>
             </div>
         </div>
     </footer>
+
+    <script src="./cookie-consent.js" defer></script>
 
     <!-- JavaScript for mobile menu -->
     <script>
@@ -293,6 +287,8 @@
                 spans[1].classList.add('opacity-0');
                 spans[2].classList.add('-rotate-45', '-translate-y-2');
             }
+
+            hamburger.setAttribute('aria-expanded', (!isOpen).toString());
         }
 
         hamburger.addEventListener('click', toggleMenu);
@@ -304,5 +300,6 @@
             link.addEventListener('click', toggleMenu);
         });
     </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap&subset=latin,latin-ext" rel="stylesheet">
 </body>
 </html>

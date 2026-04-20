@@ -1,0 +1,17 @@
+{
+  "name": "fiat-dealership-v2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/tailwind.css -o ./dist/output.css --minify",
+    "watch:css": "tailwindcss -i ./src/tailwind.css -o ./dist/output.css --watch",
+    "optimize:images": "node ./scripts/optimize-images.mjs"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "sharp": "^0.34.3",
+    "tailwindcss": "^3.4.17"
+  }
+}
+
