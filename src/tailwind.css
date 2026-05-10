@@ -1,3 +1,5 @@
+/* Vstup pro Tailwind CLI: npm run build:css → výstup dist/output.css (minifikace). */
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

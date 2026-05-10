@@ -1,3 +1,10 @@
+/**
+ * Jednorázové generování responzivních variant obrázků (WebP / PNG) pro lehčí načítání stránek.
+ * Spouštění z kořene projektu: npm run optimize:images
+ *
+ * Čte zdroje ve složce images/ podle níže vyjmenovaných souborů; pokud soubor chybí, přeskočí ho.
+ * Výstupy zapisuje vedle vstupů (např. slide-760.webp, logo-400.png) podle použití v HTML (srcset).
+ */
 import fs from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";

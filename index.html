@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Vícestránkový statický web dealera. Styly: /dist/output.css (Tailwind build). Společné skripty v patičce. -->
 <html lang="cs">
 <head>
     <meta charset="UTF-8">
@@ -471,7 +472,7 @@
 
     <script src="./cookie-consent.js" defer></script>
 
-    <!-- JavaScript for mobile menu -->
+    <!-- Mobilní navigace: přepínání postranního panelu přes Tailwind translate; zavření po kliku na odkaz nebo překrytí. -->
     <script>
         const hamburger = document.getElementById('hamburger');
         const mobileMenu = document.getElementById('mobile-menu');
@@ -516,6 +517,7 @@
             link.addEventListener('click', toggleMenu);
         });
     </script>
+    <!-- Hero karusel na úvodní stránce (knihovna ve vendor/swiper/). -->
     <script defer src="/vendor/swiper/swiper-bundle.min.js"></script>
     <script>
       document.addEventListener('DOMContentLoaded', function () {

@@ -1,3 +1,10 @@
+/**
+ * Lišta pro souhlas s analytickými cookies a podmíněné načtení Google Analytics (gtag).
+ * Ukládá volbu do localStorage (klíč CONSENT_KEY). Odkazy s data-cookie-settings-trigger
+ * znovu otevřou banner (viz patička / stránka ochrany údajů).
+ * Načítá se jako samostatný skript defer na všech stránkách; text banneru používá Tailwind utility třídy,
+ * které se do dist/output.css zahrnou díky položce ./cookie-consent.js v tailwind.config.cjs (content).
+ */
 (() => {
   const GA_MEASUREMENT_ID = 'G-PYW4CXY1Q5';
 

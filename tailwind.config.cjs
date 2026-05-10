@@ -1,4 +1,8 @@
-/** @type {import('tailwindcss').Config} */
+/**
+ * Tailwind bere třídy z všech *.html v projektu a z cookie-consent.js (banner vytváří DOM s utility třídami).
+ * Rozšířená paleta (fiat-*) odpovídá vizuální identitě řešení.
+ * @type {import('tailwindcss').Config}
+ */
 module.exports = {
   content: ["./**/*.html", "./cookie-consent.js"],
   theme: {
